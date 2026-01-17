@@ -1,0 +1,167 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<link rel="icon" href="assets/img/favicon.png" sizes="32x32" />
+	<meta http-equiv="Access-Control-Allow-Origin" content="*">
+	<title>CS8.COM</title>
+	<link href="assets/css/style.css?v=2.1" rel="stylesheet">
+</head>
+
+<body>
+	<div class="wrapper">
+		<div class="container">
+
+			<div class="abcvip"><img src="assets/img/abcvip-logo.png" class="abcviplogo"></div>
+
+			<div class="list">
+
+				<div class="item">
+					<a rel="nofollow" target="_blank" href="cs8s888.quickeverything93.workers.dev">
+						<!-- <img src="assets/img/CS8_br_logo.png" alt="CS8 BRAZIL" class="logo"> -->
+						<img src="assets/img/BRAZIL.gif" alt="CS8 BRAZIL" class="flag">
+						<span class="text">BRAZIL</span>
+					</a>
+				</div>
+
+				<div class="item">
+					<a rel="nofollow" target="_blank" href="https://safe-link-abc.cdn-83a.workers.dev/8">
+						<!-- <img src="assets/img/CS8_ph_logo.png" alt="CS8 Philipine" class="logo"> -->
+						<img src="assets/img/PHILIP.gif" alt="CS8 Philipine" class="flag">
+						<span class="text">PHILIPPINES</span>
+					</a>
+				</div>
+
+				<div class="item">
+					<a rel="nofollow" target="_blank" href="https://safe-link-abc.public-f1c.workers.dev/abc">
+						<!-- <img src="assets/img/abcvip-logo.png" alt="ABCVIP" class="logo"> -->
+						<img src="assets/img/ABC.gif" alt="ABCVIP" class="flag">
+						<span class="text">ABCVIP</span>
+					</a>
+				</div>
+
+			</div>
+
+
+			<div class="chuky">
+
+				<img class="ck" src="assets/img/ck.png">
+
+
+				<div class="copyright">
+					<h4>BRAND AMBASSADOR Year 2025-2026</h4>
+
+				</div>
+
+
+			</div>
+
+		</div>
+
+		<div class="gradient">
+		</div>
+
+		<div class="bg">
+			<div class="bg1"></div>
+			<div class="bg_site bg_pc">
+				<div class="background-image" style="background-image: url('assets/img/bg-3.png');"></div>
+
+				<div class="background-image" style="background-image: url('assets/img/bg-1.png');"></div>
+				<div class="background-image active" style="background-image: url('assets/img/bg-2.png');"></div>
+				<div class="background-image" style="background-image: url('assets/img/bg-4.png');"></div>
+
+			</div>
+
+			<div class="bg_site bg_mb">
+				<div class="background-image" style="background-image: url('assets/img/bg-mb-3.png');"></div>
+
+				<div class="background-image" style="background-image: url('assets/img/bg-mb-1.png');"></div>
+				<div class="background-image active" style="background-image: url('assets/img/bg-mb-2.png');"></div>
+				<div class="background-image" style="background-image: url('assets/img/bg-mb-4.png');"></div>
+
+			</div>
+		</div>
+	</div>
+
+
+	<script>
+
+
+		function disableScroll() {
+			document.body.style.overflow = "hidden";
+			document.addEventListener("touchmove", prevent, { passive: false });
+		}
+
+		function enableScroll() {
+			document.body.style.overflow = "";
+			document.removeEventListener("touchmove", prevent);
+		}
+
+		function prevent(e) {
+			e.preventDefault();
+		}
+
+
+
+
+
+
+
+
+
+		/* ==== PC ==== */
+		const bgImagesPc = document.querySelectorAll('.bg_pc .background-image');
+		let bgIndexPc = 0;
+
+		function toggleBgPc() {
+			bgImagesPc[bgIndexPc].classList.remove('active');
+			bgIndexPc = (bgIndexPc + 1) % bgImagesPc.length;
+			bgImagesPc[bgIndexPc].classList.add('active');
+		}
+
+		if (bgImagesPc.length > 0) {
+			bgImagesPc[bgIndexPc].classList.add('active');
+			setInterval(toggleBgPc, 3000);
+		}
+
+		/* ==== MOBILE ==== */
+		const bgImagesMb = document.querySelectorAll('.bg_mb .background-image');
+		let bgIndexMb = 0;
+
+		function toggleBgMb() {
+			bgImagesMb[bgIndexMb].classList.remove('active');
+			bgIndexMb = (bgIndexMb + 1) % bgImagesMb.length;
+			bgImagesMb[bgIndexMb].classList.add('active');
+		}
+
+		if (bgImagesMb.length > 0) {
+			bgImagesMb[bgIndexMb].classList.add('active');
+			setInterval(toggleBgMb, 3000);
+		}
+	</script>
+
+
+
+	<script>
+		function updateImage() {
+			const img = document.querySelector('.ck');
+			if (!img) return;
+
+			if (window.innerWidth <= 768) {
+				img.src = 'assets/img/ck-mb.png';
+			} else {
+				img.src = 'assets/img/ck.png';
+			}
+		}
+
+
+		window.addEventListener('load', updateImage);
+		window.addEventListener('resize', updateImage);
+	</script>
+
+</body>
+
+</html>
