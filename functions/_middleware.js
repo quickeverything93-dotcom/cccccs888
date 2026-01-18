@@ -9,22 +9,23 @@ export async function onRequest(context) {
     request.headers.get("CF-IPCountry") ||
     "XX";
 
-  // ISO 3166-1 alpha-2 国家码白名单
-  const allow = new Set([
-    "BR", "BRA", 
-    "PH", "PHL",
-    "KW", "KWT",
-    "SA", "SAU",
-    "AE", "ARE",
-    "OM", "OMN",
-    "QA", "QAT",
-    "BH", "BHR",
-    "MY", "MYS",
-    "JO", "JOR",
-    "LB", "LBN",
+  // ISO 3166-1 alpha-2 国家码禁止访问名单
+  const block = new Set([
+    "CN", "CHN", 
+    "CO", "COL", 
+    "IT", "ITA", 
+    "ES", "ESP", 
+    "TW", "TWN", 
+    "HK", "HKG", 
+    "MO", "MAC", 
+    "US", "USA", 
+    "GB", "GBR", 
+    "FR", "FRA", 
+    "RU", "RUS", 
+    "KH", "KHM", 
   ]);
 
-  if (!allow.has(country)) {
+  if (block.has(country)) {
     return new Response("Access denied.", {
       status: 403,
       headers: {
